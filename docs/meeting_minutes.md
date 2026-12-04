@@ -94,7 +94,6 @@ Use this file to preserve meeting outcomes. Record decisions in `docs/project_de
 | Identify relevant control techniques and their limitations | Shanmukha / Umaa | Next meeting | In progress |
 | Research suitable mechanical components and actuators | Rakesh / Surya | Next meeting | Pending |
 | Identify suitable sensors and their specifications | Team | Next meeting | Pending |
-| Prepare preliminary BOM | Team | Next meeting | Pending |
 | Discuss potential robot architecture based on research findings | Team | Next meeting | Pending |
 
 ---
