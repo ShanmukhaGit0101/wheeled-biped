@@ -34,8 +34,8 @@ Use this file to preserve meeting outcomes. Record decisions in `docs/project_de
 ### Action items
 | Action | Owner | Due date | Status |
 |---|---|---|---|
-| Complete individual skill matrix | All members | 27 Nov 2026 | Pending |
-| Confirm literature work packages | Team | 27 Nov 2026 | Pending |
+| Complete individual skill matrix | All members | 27 Nov 2026 | Done |
+| Confirm literature work packages | Team | 27 Nov 2026 | Done |
 | Collect and read assigned papers | All members | 4 Dec 2026 | Pending |
 
 ---
