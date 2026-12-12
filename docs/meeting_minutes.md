@@ -99,22 +99,52 @@ Use this file to preserve meeting outcomes. Record decisions in `docs/project_de
 
 ---
 
-## Reusable meeting template
+## Meeting — 11 December 2026
 
-### Meeting — [date]
-**Attendees:**
-**Purpose:**
+**Purpose:**Review project progress and plan tasks for the first review.  
+**Attendees:** Shanmukha, Rakesh, Surya, Umaa
 
-**Discussion notes**
-- 
+### Agenda
+1. Review research papers on reinforcement learning and terrain adaptation.
+2. Discuss robot dimensions, kinematics, dynamics and motor selection.
+3. Review basic mechanical design and simulation plans.
+4. Finalize literature survey and select six papers for the first review.
+5. Plan preparation of the first-review PPT.
 
-**Decisions**
-- 
+### Discussion notes
+- Presented research papers and project progress to the mentor.
+- Discussed reinforcement learning for terrain adaptation.
+- Finalized preliminary robot height as 50 cm.
+- Completed initial kinematic equations.
+- Dynamics analysis to be carried out in MATLAB.
+- Discussed motor selection and terrain evaluation.
+- Basic robot design targeted for completion by next week.
+- Shortlist six research papers and classify the literature survey.
+- Prepare PPT for the first project review..
 
-**Open questions**
-- 
+### Decisions made
+- Proceed with MATLAB-based dynamics analysis.
+- Conduct an in-depth study of RL approaches.
+- Complete preliminary design and motor selection.
+- Develop the robot model after completing calculations.
+- Finalize six papers and prepare the literature survey and review PPT.
+### Open questions
+- Which RL algorithm is suitable?
+- What motor torque and specifications are required?
+- Which terrains should be considered for testing?
+- How will the model be validated?eed to be considered?
+- What is the research novelty of our project, and how can we differentiate it from existing work?
 
-**Action items**
+### Action items
 | Action | Owner | Due date | Status |
 |---|---|---|---|
+|Complete dynamics analysis in MATLAB |	Shanmukha / Team |	Next meeting |	Pending
+|Study RL approaches | Shanmukha / Umaa |	Next meeting |	In progress
+|Research motor selection and torque |	Rakesh / Surya |	Next meeting	Pending
+|Complete basic robot design | Team	Next meeting |	In progress
+|Shortlist six papers and classify literature |	All members |	First review |	Pending
+|Prepare first-review PPT	 | All members |	First review |	Pending
+
+---
+
 | | | | |
