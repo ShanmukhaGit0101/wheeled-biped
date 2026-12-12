@@ -101,7 +101,7 @@ Use this file to preserve meeting outcomes. Record decisions in `docs/project_de
 
 ## Meeting — 11 December 2026
 
-**Purpose:**Review project progress and plan tasks for the first review.  
+**Purpose:** Review project progress and plan tasks for the first review.  
 **Attendees:** Shanmukha, Rakesh, Surya, Umaa
 
 ### Agenda
