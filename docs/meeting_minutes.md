@@ -140,11 +140,10 @@ Use this file to preserve meeting outcomes. Record decisions in `docs/project_de
 |---|---|---|---|
 |Complete dynamics analysis in MATLAB |	Shanmukha / Team |	Next meeting |	Pending
 |Study RL approaches | Shanmukha / Umaa |	Next meeting |	In progress
-|Research motor selection and torque |	Rakesh / Surya |	Next meeting	Pending
-|Complete basic robot design | Team	Next meeting |	In progress
+|Research motor selection and torque |	Rakesh / Surya |	Next meeting |	Pending
+|Complete basic robot design | Team | Next meeting |	In progress
 |Shortlist six papers and classify literature |	All members |	First review |	Pending
 |Prepare first-review PPT	 | All members |	First review |	Pending
 
 ---
 
-| | | | |
