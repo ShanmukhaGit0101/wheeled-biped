@@ -147,3 +147,40 @@ Use this file to preserve meeting outcomes. Record decisions in `docs/project_de
 
 ---
 
+## Meeting — 18 December 2026
+
+**Purpose:** Prepare for the first project review and consolidate the presentation.  
+**Attendees:** Shanmukha, Rakesh, Surya, Umaa
+
+### Agenda
+1. Review the progress of the first-review presentation.
+2. Consolidate the literature survey and research findings.
+3. Organize the technical content for the review.
+4. Plan the remaining preparation before the review.
+
+### Discussion notes
+- Worked on preparing the presentation for the first project review.
+- Consolidated the selected research papers and their key findings.
+- Prepared the comparative summary and identified research gaps from the reviewed papers.
+- Organized the project progress and technical content for presentation.
+- The first project review was postponed to the following week.
+
+### Decisions made
+- Continue preparing and refining the review presentation.
+- Use the additional time to verify the research content and improve presentation readiness.
+- Attend the first project review the following week.
+
+### Open questions
+- Are there any changes required in the presentation based on the final review preparation?
+- What feedback and directions will be provided by the review panel?
+
+### Action items
+| Action | Owner | Due date | Status |
+|---|---|---|---|
+| Refine and finalize the first-review PPT | All members | Next week | In progress |
+| Verify the literature survey and comparative summary | All members | Next week | In progress |
+| Prepare for questions from the review panel | All members | Next week | Pending |
+| Present project progress during the review | All members | Next week | Pending |
+
+---
+
