@@ -45,9 +45,9 @@ Use this file to preserve meeting outcomes. Record decisions in `docs/project_de
 |---|---|---|---|
 | Complete individual skill matrix | All members | 27 Nov 2026 | Done |
 | Confirm literature work packages | Team | 27 Nov 2026 | Done |
-| Identify and collect two relevant research papers | All members | 4 Dec 2026 | In progress |
-| Study assigned research papers | All members | 4 Dec 2026 | In progress |
-| Update literature survey matrix | All members | 4 Dec 2026 | Pending |
+| Identify and collect two relevant research papers | All members | 4 Dec 2026 | Done |
+| Study assigned research papers | All members | 4 Dec 2026 | Done |
+| Update literature survey matrix | All members | 4 Dec 2026 | Done |
 
 ---
 
@@ -89,13 +89,13 @@ Use this file to preserve meeting outcomes. Record decisions in `docs/project_de
 ### Action items
 | Action | Owner | Due date | Status |
 |---|---|---|---|
-| Complete assigned research paper analysis | All members | Next meeting | In progress |
-| Update the literature survey comparison matrix | All members | Next meeting | In progress |
-| Identify relevant control techniques and their limitations | Shanmukha / Umaa | Next meeting | In progress |
+| Complete assigned research paper analysis | All members | Next meeting | Done |
+| Update the literature survey comparison matrix | All members | Next meeting | Done |
+| Identify relevant control techniques and their limitations | Shanmukha / Umaa | Next meeting | Done |
 | Research suitable mechanical components and actuators | Rakesh / Surya | Next meeting | Pending |
 | Identify suitable sensors and their specifications | Team | Next meeting | Pending |
 | Prepare preliminary BOM | Team | Next meeting | Pending |
-| Discuss potential robot architecture based on research findings | Team | Next meeting | Pending |
+| Discuss potential robot architecture based on research findings | Team | Next meeting | In progress |
 
 ---
 
@@ -138,12 +138,12 @@ Use this file to preserve meeting outcomes. Record decisions in `docs/project_de
 ### Action items
 | Action | Owner | Due date | Status |
 |---|---|---|---|
-|Complete dynamics analysis in MATLAB |	Shanmukha / Team |	Next meeting |	Pending
+|Complete dynamics analysis in MATLAB |	Shanmukha / Team |	Next meeting |	In progress
 |Study RL approaches | Shanmukha / Umaa |	Next meeting |	In progress
 |Research motor selection and torque |	Rakesh / Surya |	Next meeting |	Pending
 |Complete basic robot design | Team | Next meeting |	In progress
-|Shortlist six papers and classify literature |	All members |	First review |	Pending
-|Prepare first-review PPT	 | All members |	First review |	Pending
+|Shortlist six papers and classify literature |	All members |	First review |	Done
+|Prepare first-review PPT	 | All members |	First review |	Done
 
 ---
 
@@ -177,9 +177,9 @@ Use this file to preserve meeting outcomes. Record decisions in `docs/project_de
 ### Action items
 | Action | Owner | Due date | Status |
 |---|---|---|---|
-| Refine and finalize the first-review PPT | All members | Next week | In progress |
-| Verify the literature survey and comparative summary | All members | Next week | In progress |
-| Prepare for questions from the review panel | All members | Next week | Pending |
+| Refine and finalize the first-review PPT | All members | Next week | Done |
+| Verify the literature survey and comparative summary | All members | Next week | Done |
+| Prepare for questions from the review panel | All members | Next week | In progress |
 | Present project progress during the review | All members | Next week | Pending |
 
 ---
