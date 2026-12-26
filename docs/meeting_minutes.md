@@ -184,3 +184,39 @@ Use this file to preserve meeting outcomes. Record decisions in `docs/project_de
 
 ---
 
+## Meeting — 24 December 2026
+
+**Purpose:** Present project progress and discuss the next development stage.  
+**Attendees:** Shanmukha, Rakesh, Surya, Umaa
+
+### Agenda
+1. Present the current project progress to the mentor.
+2. Receive feedback on the proposed design and control approach.
+3. Discuss the priorities for the next project phase.
+
+### Discussion notes
+- Presented the project progress and literature review to the mentor.
+- The mentor advised removing the reinforcement learning (RL) component from the current scope.
+- The immediate priority is to complete the CAD design of the robot and develop a physical prototype.
+- Discussed revising the project plan based on the mentor's feedback.
+
+### Decisions made
+- Defer the RL component and focus on the mechanical design first.
+- Prioritize completing the CAD model before proceeding with prototype fabrication.
+- Prepare a working prototype for the next review.
+
+### Open questions
+- What changes are required in the robot's mechanical design?
+- Which components and fabrication methods should be selected for the prototype?
+- What is the revised timeline for CAD completion and prototype development?
+
+### Action items
+| Action | Owner | Due date | Status |
+|---|---|---|---|
+| Revise the project scope and plan based on mentor feedback | All members | Next meeting | In progress |
+| Complete the robot's CAD design | Team | Next review | Pending |
+| Finalize components and fabrication requirements | Team | Next review | Pending |
+| Develop the physical prototype | Team | Next review | Pending |
+
+---
+
