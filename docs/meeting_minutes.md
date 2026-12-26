@@ -139,7 +139,7 @@ Use this file to preserve meeting outcomes. Record decisions in `docs/project_de
 | Action | Owner | Due date | Status |
 |---|---|---|---|
 |Complete dynamics analysis in MATLAB |	Shanmukha / Team |	Next meeting |	In progress
-|Study RL approaches | Shanmukha / Umaa |	Next meeting |	In progress
+|Study RL approaches | Shanmukha / Umaa |	Next meeting |	Done
 |Research motor selection and torque |	Rakesh / Surya |	Next meeting |	Pending
 |Complete basic robot design | Team | Next meeting |	In progress
 |Shortlist six papers and classify literature |	All members |	First review |	Done
@@ -179,8 +179,8 @@ Use this file to preserve meeting outcomes. Record decisions in `docs/project_de
 |---|---|---|---|
 | Refine and finalize the first-review PPT | All members | Next week | Done |
 | Verify the literature survey and comparative summary | All members | Next week | Done |
-| Prepare for questions from the review panel | All members | Next week | In progress |
-| Present project progress during the review | All members | Next week | Pending |
+| Prepare for questions from the review panel | All members | Next week | Done |
+| Present project progress during the review | All members | Next week | Done |
 
 ---
 
