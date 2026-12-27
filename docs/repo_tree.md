@@ -1,14 +1,13 @@
 # Repository Structure
 
-Keep the repository small and organised around durable project records and actual engineering deliverables. Do not create folders or documents merely to represent every task.
+Keep the repository organised around project records and actual engineering deliverables. Avoid empty folders and duplicate planning documents.
 
-## Current and intended structure
+## Current repository
 
 ```text
 wheeled-biped/
 ├── README.md
 ├── LICENSE
-├── .gitignore
 ├── project_rules.md
 │
 ├── docs/
@@ -17,49 +16,40 @@ wheeled-biped/
 │   ├── project_decisions.md
 │   ├── meeting_minutes.md
 │   ├── team_strengths.md
-│   ├── work_breakdown.md
+│   ├── task_bins.md
 │   ├── repo_tree.md
 │   └── misc/
 │       └── R1_slides.md
 │
-├── research/
-│   └── literature_survey.md
-│
-└── engineering/              # Add subfolders when real work is ready
-    ├── mechanical/
-    ├── modelling/
-    ├── simulation/
-    ├── control/
-    ├── electronics/
-    └── experiments/
+└── research/
+    └── literature_survey.md
 ```
 
-The engineering subfolders above are the intended grouping. Create them only when adding the first relevant files; avoid empty placeholder folders.
-
-## Directory responsibilities
+## File responsibilities
 
 | Path | Purpose |
 |---|---|
-| Root files | Project introduction, license, ignore rules, and collaboration conventions |
-| docs/ | Progress, roadmap, accepted decisions, meeting records, team skills, work breakdown, and repository guide |
-| docs/misc/ | Historical or supporting review material that should be retained but is not part of the active project specification |
-| research/ | Literature survey, paper notes, and research references |
-| engineering/mechanical/ | CAD assemblies, part drawings, manufacturing files, and mechanical validation |
-| engineering/modelling/ | Kinematics, dynamics, MATLAB scripts, derivations, and engineering calculations |
-| engineering/simulation/ | MuJoCo models, simulation configuration, scenarios, and results |
-| engineering/control/ | LQR, PD, gain scheduling, controller implementation notes, and tuning |
-| engineering/electronics/ | Electrical schematics, wiring, firmware, and embedded implementation |
-| engineering/experiments/ | Test procedures, raw/processed logs, plots, and validation reports |
+| README.md | Project overview and navigation |
+| project_rules.md | Collaboration and repository conventions |
+| docs/progress.md | Actual progress, mentor feedback, blockers, and next actions |
+| docs/roadmap.md | Milestones, parallel workstreams, and review deliverables |
+| docs/project_decisions.md | Accepted technical choices and unresolved decisions |
+| docs/meeting_minutes.md | Concise meeting summaries, feedback, and action records |
+| docs/team_strengths.md | Team skill matrix and skill-based inference |
+| docs/task_bins.md | Eight consolidated work bins and their task breakdown |
+| docs/repo_tree.md | Repository organisation guide |
+| docs/misc/R1_slides.md | Historical first-review slide content; retained as an archive |
+| research/literature_survey.md | Assigned research areas and completed paper comparison matrix |
 
-## Documentation ownership
+## Engineering files
 
-- README.md: concise project description and navigation.
-- docs/progress.md: actual progress, review feedback, blockers, and next actions.
-- docs/roadmap.md: target milestones and development sequence.
-- docs/project_decisions.md: authoritative technical decisions and open choices.
-- docs/meeting_minutes.md: meeting discussion and action records.
-- docs/team_strengths.md: team skill matrix and work preferences.
-- docs/work_breakdown.md: consolidated work bins and task-level scope.
-- research/literature_survey.md: literature collection and comparison.
+Create engineering directories only when the first real deliverables are ready. Use these groupings as needed:
 
-Avoid duplicating the same information across files. Record mentor comments in meeting minutes, summarise their impact in progress, and put only accepted technical changes in project decisions.
+- `engineering/mechanical/` — CAD, drawings, and fabrication files.
+- `engineering/modelling/` — kinematics, dynamics, MATLAB, and calculations.
+- `engineering/simulation/` — MuJoCo models and simulation results.
+- `engineering/control/` — controller design, implementation, and tuning.
+- `engineering/electronics/` — schematics, wiring, and firmware.
+- `engineering/experiments/` — test procedures, logs, datasets, and plots.
+
+Do not create placeholder directories just to match this list. Add a folder when its first useful file is ready.
