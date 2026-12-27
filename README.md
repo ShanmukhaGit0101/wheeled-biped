@@ -71,7 +71,7 @@ See the [roadmap](docs/roadmap.md) for development phases and [progress tracker]
 
 Create technical folders only when the corresponding work produces real files. Intended grouping:
 
-\`\`\`text
+```text
 engineering/
 ├── mechanical/       # CAD, drawings, fabrication files
 ├── modelling/        # Kinematics, dynamics, MATLAB and calculations
@@ -79,7 +79,7 @@ engineering/
 ├── control/          # Controller design, implementation and tuning
 ├── electronics/      # Schematics, firmware and wiring
 └── experiments/      # Test procedures, logs, datasets and plots
-\`\`\`
+```
 
 Do not add empty folders or duplicate planning documents. Keep the project record concise and link technical evidence where it is produced.
 
