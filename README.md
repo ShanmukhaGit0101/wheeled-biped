@@ -1,4 +1,4 @@
-# Design and Control of a Wheeled Mobile Robot
+# Design and Control of a Wheeled Biped Robot
 
 A semester mini-project to design, model, build, and control a compact wheeled-biped robot. The platform combines differential wheeled locomotion with articulated legs. The immediate engineering focus is a reliable prototype and stable planar-surface operation.
 
