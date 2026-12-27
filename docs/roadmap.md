@@ -1,57 +1,69 @@
 # Project Roadmap
 
-**Target final review/demo:** Mid-March 2027  
-**Planning principle:** Mechanical/hardware development and simulation/control development should progress in parallel and converge during integration.
+**Review 2:** 12 February 2027  
+**Final review / demonstration target:** Mid-March 2027
+
+The immediate priority is a working physical prototype and a validated classical balance-control baseline. Mechanical/hardware work and analytical/simulation work should proceed in parallel and converge during integration.
 
 ## 1. Milestones
 
-| Period | Phase | Main activities | Deliverables / exit criteria |
+| Period | Phase | Main activities | Exit evidence |
 |---|---|---|---|
-| 26 Nov 2026 | Project setup | Create repository, collect papers, prepare team skill matrix | Repository structure; paper list; team inputs requested |
-| 27 Nov–4 Dec | Literature survey | Read and compare prior work; identify feasible architectures and research gaps | Completed literature matrix; survey summary; candidate directions |
-| 27 Nov | Team decision meeting | Discuss objectives, constraints, architecture candidates, and decision criteria | Meeting minutes; unresolved questions and owners |
-| 5–7 Dec | Concept selection | Compare concepts against cost, manufacturability, controllability, and research value | Selected concept and documented rationale |
-| 8–18 Dec | Detailed design + simulation foundation | CAD layout, preliminary calculations, actuator sizing, initial robot model | Review 1 package: detailed design, preliminary BOM, assumptions, initial simulation plan |
-| 19–31 Dec | Design validation | Refine CAD, check loads/clearances, verify actuator and component choices, finalize BOM | Design freeze target: 31 Dec |
-| 1–31 Jan 2027 | Manufacturing + subsystem development | Fabricate parts; develop electronics, firmware, simulation model, and baseline controllers in parallel | Fabricated subsystems; test records; working simulation |
-| 1–11 Feb | Assembly and integration | Assemble, wire, calibrate, integrate controller and sensors; commission safely | Integrated robot ready for Review 2 |
-| 12 Feb | Review 2 | Demonstrate assembled robot and report current performance | Review 2 evidence and action list |
-| 13 Feb–mid-March | Control refinement and validation | Tune baseline control; evaluate height adaptation and obstacle tasks; advanced control/RL only if feasible | Experimental results, comparison plots, final demo and report |
+| Late December 2026 | Scope and design consolidation | Apply Review 1 feedback; verify configuration, coordinate conventions, CAD dimensions, and requirements | Updated decisions, CAD plan, task bins |
+| Late Dec–early Jan | Mechanical design and engineering analysis | Complete CAD; estimate mass/COM/inertia; derive kinematics and reduced WIP dynamics; calculate wheel and joint requirements | CAD assembly, derivations, preliminary sizing and BOM |
+| January 2027 | Fabrication and parallel development | Manufacture chassis/links; procure components; build staged MuJoCo model; develop MATLAB analysis and fixed LQR; prepare Teensy firmware and sensor interfaces | Fabricated subsystems, simulation baseline, controller and firmware tests |
+| 1–11 February | Assembly and commissioning | Assemble robot, integrate power and sensors, validate motor/encoder directions, IMU, E-stop and wiring | Safe integrated prototype with documented subsystem checks |
+| 12 February | Review 2 | Present mechanical progress, prototype, modelling and initial balancing/control results | Review 2 demonstration, results and action list |
+| 13 February–mid-March | Control integration and validation | Integrate wheel velocity/yaw and leg posture control; evaluate height changes and gain-scheduled LQR; run repeatable planar tests | Integrated controller, test dataset, comparison plots and final demonstration |
+| Mid-March | Final review | Present design, modelling, implementation, experiments, limitations and future work | Final report, presentation and working demonstration |
+
+Dates are planning targets, not claims that work is complete. Update the roadmap when procurement, fabrication, or review feedback changes the schedule.
 
 ## 2. Parallel workstreams
 
 ### Mechanical and hardware
-- Architecture and requirements
-- Mechanism and drivetrain design
-- Structural and actuator calculations
-- CAD, drawings, and BOM
-- Manufacturing, assembly, wiring, and calibration
+- Finalise CAD, dimensions, joint layout, and manufacturing drawings.
+- Extract mass properties and verify clearances and mechanical limits.
+- Calculate wheel-drive and leg-actuator requirements before purchasing actuators.
+- Prepare the BOM, source components, fabricate, assemble, and wire the robot.
+- Validate each hardware subsystem before closed-loop balancing.
 
-### Simulation and control
-- Robot model and coordinate frames
-- Physics/simulation setup
-- Kinematics and dynamics
-- Baseline balancing and wheel/leg coordination
-- Test scenarios and measurable performance metrics
-- Controller refinement and hardware-simulation comparison
+### Modelling and simulation
+- Freeze coordinate frames, generalized coordinates, and sign conventions.
+- Complete forward/inverse kinematics and Jacobian validation.
+- Derive a reduced fixed-leg wheeled-inverted-pendulum model first.
+- Linearise around the upright equilibrium and verify controllability.
+- Build MuJoCo progressively: balancing model, articulated leg model, then integrated robot.
+- Compare analytical predictions with simulation and, later, hardware observations.
+
+### Control and embedded implementation
+- Establish IMU/encoder state estimation.
+- Implement fixed-configuration LQR as the first balance controller.
+- Add wheel velocity and differential-yaw loops.
+- Add joint PD and controlled height regulation after baseline balance.
+- Evaluate gain scheduling across selected leg-height configurations.
+- Run the real-time balance loop on the microcontroller; use ROS 2/host tools only where useful for higher-level integration, visualisation, or logging.
 
 ### Research and documentation
-- Literature matrix and gap analysis
-- Decision records and design justification
-- Weekly progress evidence
-- Test reports, plots, and final presentation
+- Maintain the literature survey and design rationale.
+- Record mentor feedback and resulting scope changes in progress.md.
+- Record accepted technical choices in project_decisions.md.
+- Maintain calculations, test procedures, evidence, plots, and review material.
 
-## 3. Weekly cadence
-- **Friday:** Update progress and prepare the faculty update.
-- **Team meeting:** Review blockers, interfaces, upcoming tasks, and decisions.
-- **After each milestone:** Record what was achieved, what changed, and the next actions.
+## 3. Review deliverables
 
-## 4. Schedule risks
-- Freeze the mechanical architecture early enough to protect the manufacturing window.
-- Check component lead times before the design freeze.
-- Keep a simple baseline controller as the minimum viable control deliverable.
-- Treat advanced adaptive control or reinforcement learning as stretch work until the core robot is assembled and stable.
-- Reserve time after assembly for debugging; do not schedule the final demo immediately after first power-on.
+### Review 2 — 12 February 2027
+- Mechanical CAD and fabrication/assembly status.
+- Updated BOM and actuator-sizing rationale.
+- Kinematic and reduced dynamic model.
+- MuJoCo balancing simulation.
+- Fixed-configuration LQR design and simulation.
+- Hardware subsystem validation and initial balancing evidence, if safe and ready.
 
-## 5. Status
-This is the initial target plan. Update dates and owners after the team meeting. Actual progress belongs in `docs/progress.md`; approved technical choices belong in `docs/project_decisions.md`.
+### Final review — mid-March 2027
+- Integrated wheeled-biped prototype.
+- Balance and planar locomotion demonstration.
+- Wheel and leg control integration.
+- Height adaptation and gain-scheduled LQR evaluation, subject to hardware readiness.
+- Quantitative experimental results and limitations.
+- Future work, including possible RL-based supervisory control.

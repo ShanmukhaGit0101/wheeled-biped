@@ -1,75 +1,89 @@
 # Project Decisions
 
-This file is the authoritative record of technical choices. Keep unresolved items marked **TBD** until the team agrees. Record the date, decision, alternatives, rationale, and owner for every important freeze.
+This is the authoritative record of technical choices. Distinguish **selected**, **provisional**, **planned**, and **TBD** items. A planned controller or component is not a completed implementation or a purchased part.
 
-## 1. Project definition
+## 1. Project definition and constraints
 
-| Item | Current status | Notes |
+| Item | Current direction | Status / notes |
 |---|---|---|
-| Project name | Wheeled Biped | Working title |
-| Main objective | Under discussion | Wheeled locomotion with articulated height adaptation and dynamic balance |
-| Primary research contribution | TBD | To emerge from the literature gap analysis |
-| Demonstration scenario | TBD | Define measurable terrain/obstacle and balancing tasks |
-| Final prototype scope | TBD | Must fit the budget, facilities, and semester timeline |
+| Project title | Design and Control of a Wheeled Mobile Robot | Working project title |
+| Platform | Wheeled-biped with two driven wheels and two articulated legs | Working configuration |
+| Degrees of freedom | 6 total: 2 wheels, 2 hips, 2 knees | Current configuration |
+| Main objective | Design, model, build, and control a compact wheeled-biped robot | Current scope |
+| Target overall height | Below 0.50 m | Design constraint |
+| Budget | Below ₹10,000 | Project constraint |
+| Team | Four members | Confirmed |
+| Primary operating/test scope | Planar-surface balance and wheeled locomotion; controlled height changes as a later stage | Core validation direction |
+| Final demonstration | Working prototype and experimentally supported control results | Target |
 
-## 2. Architecture decisions
+## 2. Mechanical and actuation decisions
 
-| Decision | Options to evaluate | Status | Rationale / evidence |
-|---|---|---|---|
-| Overall morphology | Two-wheel platform with articulated legs; alternatives from survey | TBD | |
-| Wheel arrangement and drive | Differential / other feasible arrangement | TBD | |
-| Leg DOF and joint layout | Hip-knee arrangement / alternatives | TBD | |
-| Leg linkage or topology | Direct link / linkage / other manufacturable mechanism | TBD | |
-| Height adaptation method | Joint coordination / variable geometry / other | TBD | |
-| Drivetrain | Direct drive / belt / gear / other | TBD | |
-| Actuators | DC geared motor / BLDC / servo / other | TBD | |
-| Sensors | IMU, encoders, distance/vision sensors as needed | TBD | |
-| Main controller | TBD | TBD | |
-| Power system | TBD | TBD | |
-| Materials and fabrication | 3D print, machining, sheet/plate, welding as appropriate | TBD | |
-
-## 3. Modelling, simulation and control
-
-| Decision | Current direction | Status |
+| Item | Current direction | Status / notes |
 |---|---|---|
-| Simulation stack | ROS 2 Humble + Gazebo | Planned; exact Gazebo distribution TBD |
-| Robot description | URDF/Xacro, subject to final architecture | TBD |
-| Dynamics model | Derive from frozen mechanical design | TBD |
-| Baseline controller | Classical control to be established first | TBD |
-| Advanced control | Adaptive / impedance / other, selected after baseline | TBD |
-| Reinforcement learning | Simulation exploration only unless time and evidence justify more | Optional / TBD |
-| Hardware-simulation validation | Define common metrics and scenarios | TBD |
+| Wheel arrangement | Differential drive | Selected |
+| Wheel motors | 12 V geared DC motors with encoders | Motor model and gear ratio TBD |
+| Leg actuators | Hip and knee actuators selected after torque/speed calculations | TBD; do not purchase before sizing |
+| Leg mechanism | Final linkage and joint arrangement | Under design |
+| Mechanical dimensions | Verify against current CAD | Not frozen |
+| Mass properties | Extract from CAD and validate | Pending |
+| Fabrication | Use available 3D printing, CNC, lathe/milling, welding and sheet-metal facilities as appropriate | Available facilities |
 
-## 4. Constraints
+## 3. Electronics and sensing
 
-| Constraint | Current value / status |
+| Item | Current direction | Status / notes |
+|---|---|---|
+| Real-time controller | Teensy primary; STM32 secondary alternative | Direction selected; exact board TBD |
+| IMU | MPU6050 | Selected for initial prototype |
+| Wheel feedback | Motor encoders | Required; exact resolution TBD |
+| Motor drivers | Select from motor rated/peak current requirements | TBD |
+| Battery and power rails | Size after actuator and current budget | TBD |
+| Emergency stop | Independent hardware E-stop / power interruption | Required design item |
+| Balance-loop execution | Run on microcontroller at a fixed real-time rate | Design direction |
+| ROS 2 | Optional for high-level integration, visualisation or logging | Not a dependency for the real-time balance loop |
+
+## 4. Modelling, simulation, and control
+
+| Item | Current direction | Status / notes |
+|---|---|---|
+| Simulation environment | MuJoCo | Selected |
+| Analytical tools | MATLAB for kinematics, dynamics, linearisation and LQR analysis | Planned workflow |
+| Coordinate conventions | Chassis reference; hip angle q1 measured from world horizontal; q2 relative to q1 | Existing modelling convention; verify against final CAD |
+| First dynamics model | Reduced fixed-leg wheeled-inverted-pendulum (WIP) model | First modelling priority |
+| State estimation | IMU and wheel encoder feedback | Planned |
+| Initial balance controller | Fixed-configuration LQR | First controller target |
+| Wheel locomotion | Velocity control and differential yaw control | Planned after balance baseline |
+| Leg control | Joint-space PD / controlled height regulation | Planned after balance baseline |
+| Advanced balance | Height-dependent or gain-scheduled LQR | Later development target |
+| Reinforcement learning | Retain as a future research extension for possible terrain-informed supervisory control | Excluded from core scope; revisit only if time and mentor approval permit |
+
+## 5. Review and schedule constraints
+
+| Milestone | Date / target |
 |---|---|
-| Project budget | Below ₹10,000 |
-| Team size | 4 |
-| Fabrication access | 3D printing, CNC machining, lathe/milling, welding |
-| Review 1 | 18 December 2026 |
-| Design completion target | 31 December 2026 |
-| Manufacturing window | 1–31 January 2027 |
-| Assembly/integration window | 1–11 February 2027 |
+| Review 1 and mentor feedback | 24 December 2026 |
 | Review 2 | 12 February 2027 |
-| Final demonstration | Mid-March 2027 |
+| Final review / demonstration | Mid-March 2027 |
 
-## 5. Decision log
+## 6. Decision log
 
-| Date | Decision / question | Outcome | Rationale / evidence | Owner |
-|---|---|---|---|---|
-| 27 Nov 2026 | Architecture and project scope meeting | Pending | Record after meeting | Team |
+| Date | Decision / update | Status | Rationale / evidence |
+|---|---|---|---|
+| 24 Dec 2026 | Defer RL from immediate implementation; prioritise CAD, prototype and feasible control | Accepted project direction | Mentor feedback after Review 1 |
+| 28 Dec 2026 | Use a fixed-leg WIP + LQR baseline before integrating leg adaptation | Development sequence | Reduces modelling and control integration risk |
+| 28 Dec 2026 | Use MuJoCo as the simulation environment | Selected | Current project simulation choice |
+| 28 Dec 2026 | Teensy primary, STM32 secondary; MPU6050 for initial IMU | Current hardware direction | Exact board and wiring still require confirmation |
 
-## 6. Freeze checklist
-- [ ] Demonstration objective and measurable success criteria
-- [ ] Mechanical architecture and DOF
-- [ ] Leg mechanism and height-adjustment method
-- [ ] Wheel and drivetrain arrangement
-- [ ] Actuator and sensor selection
-- [ ] Controller and power architecture
-- [ ] Preliminary dimensions and mass budget
-- [ ] Costed BOM and sourcing plan
-- [ ] Simulation model scope
-- [ ] Safety and emergency-stop plan
+## 7. Open decisions and freeze checklist
 
-Do not tick an item until the decision is documented and accepted by the team.
+- [ ] Freeze detailed mechanical layout and CAD dimensions.
+- [ ] Verify coordinate frames and sign conventions against CAD.
+- [ ] Complete mass budget, centre of mass, and link/chassis inertias.
+- [ ] Calculate wheel motor torque, speed, power, and encoder requirements.
+- [ ] Calculate hip/knee torque and speed envelopes.
+- [ ] Select leg actuators based on calculations and availability.
+- [ ] Select motor drivers, battery, regulators, and wiring.
+- [ ] Finalise the emergency-stop and safe-test arrangement.
+- [ ] Validate the reduced WIP model and linearisation.
+- [ ] Validate fixed-gain LQR in simulation before hardware testing.
+
+Do not mark an item complete until the choice is documented and supported by the relevant calculation, drawing, datasheet, simulation, or test evidence.
