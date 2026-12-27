@@ -1,222 +1,165 @@
 # Meeting Minutes
 
-Use this file to preserve meeting outcomes. Record decisions in `docs/project_decisions.md` as well; this file captures the discussion and action items.
+Use this file to preserve meeting discussions and action items. Record accepted technical choices in docs/project_decisions.md and resulting progress/actions in docs/progress.md.
 
 ## Meeting — 27 November 2026
 
 **Purpose:** Project planning, team discussion and literature survey allocation  
-**Attendees:** Shanmukha, Rakesh, Surya, Umaa
+**Attendees:** Shanmukha, Rakesh, Surya, Uma
 
 ### Agenda
-1. Discuss the project objectives and expected outcome.
-2. Review project constraints, including budget, team size and project timeline.
-3. Discuss possible wheeled-biped robot configurations.
-4. Identify the major technical areas requiring research.
-5. Allocate literature survey topics among team members.
+1. Discuss project objectives and expected outcome.
+2. Review constraints, including budget, team size and timeline.
+3. Discuss possible wheeled-biped configurations.
+4. Identify major technical research areas.
+5. Allocate literature-survey topics.
 6. Discuss individual skills and responsibilities.
 7. Establish immediate tasks and deadlines.
 
 ### Discussion notes
-- Discussed the concept of a height-adaptive wheeled-biped robot combining wheeled mobility with articulated legs.
-- Identified mechanical design, drivetrain, dynamics, balance control and terrain adaptation as the major research areas.
-- Discussed the importance of selecting a feasible mechanical architecture within the available budget of ₹10,000.
-- Reviewed the team's individual technical strengths and interests.
-- Divided the literature survey into four research areas:
-  - Bin 1: Robot Morphology and Mechanical Design — Rakesh.
-  - Bin 2: Actuation, Drivetrain and Transmission — Surya.
-  - Bin 3: Dynamics, Balance and Control — Shanmukha.
-  - Bin 4: Locomotion, Terrain Adaptation and Intelligent Control — Umaa.
-- Agreed to study existing research papers before finalizing the robot's architecture and control approach.
+- Discussed a height-adaptive wheeled-biped concept combining wheeled mobility with articulated legs.
+- Identified mechanical design, drivetrain, dynamics, balance control and terrain adaptation as major research areas.
+- Discussed selecting a feasible architecture within the ₹10,000 budget.
+- Reviewed team strengths and interests.
+- Divided the literature survey into four areas: morphology/mechanical design (Rakesh), actuation/drivetrain (Surya), dynamics/balance/control (Shanmukha), and locomotion/terrain adaptation/intelligent control (Uma).
+- Agreed to study prior work before finalising the architecture and control approach.
 
-### Decisions made
-- Literature survey work would be distributed among all four team members.
-- Each member would identify and study relevant research papers from their assigned area.
-- A common literature survey matrix would be maintained to compare research papers.
-- Final mechanical and control architecture decisions would be made after reviewing the research findings.
-
-### Open questions
-- What mechanical configuration is most suitable for the proposed robot?
-- What leg mechanism and drivetrain should be considered?
-- Which actuators and sensors would be suitable within the budget?
-- What control approach would provide stable and adaptive locomotion?
+### Decisions
+- Distribute literature-survey work across the team.
+- Maintain a common literature comparison matrix.
+- Finalise mechanical and control architecture after reviewing research findings.
 
 ### Action items
+
 | Action | Owner | Due date | Status |
 |---|---|---|---|
 | Complete individual skill matrix | All members | 27 Nov 2026 | Done |
 | Confirm literature work packages | Team | 27 Nov 2026 | Done |
-| Identify and collect two relevant research papers | All members | 4 Dec 2026 | Done |
-| Study assigned research papers | All members | 4 Dec 2026 | Done |
-| Update literature survey matrix | All members | 4 Dec 2026 | Done |
+| Identify and collect relevant papers | All members | 4 Dec 2026 | Done |
+| Study assigned papers and update matrix | All members | 4 Dec 2026 | Done |
 
 ---
 
 ## Meeting — 4 December 2026
 
-**Purpose:** Literature review progress, research paper analysis and identification of suitable technical approaches  
-**Attendees:** Shanmukha, Rakesh, Umaa
-
-### Agenda
-1. Review the progress of individual literature surveys.
-2. Discuss the selected research papers and their relevance to the project.
-3. Understand existing approaches for wheeled-biped locomotion.
-4. Explore reinforcement learning and terrain adaptation techniques.
-5. Identify possible components and technical requirements.
-6. Plan the next stage of research and development.
+**Purpose:** Literature review progress and identification of technical approaches  
+**Attendees:** Shanmukha, Rakesh, Uma
 
 ### Discussion notes
-- Reviewed the progress of research paper collection and screening based on the assigned research areas.
-- Discussed the importance of understanding the methodology, robot configuration, control techniques, experimental results and limitations of each research paper.
-- Explored reinforcement-learning-based terrain adaptation for bipedal wheeled robots, particularly its application in handling different terrain conditions.
-- Did the basic simulation in MujoCo
-- Identified the need to understand the mechanical and electrical requirements before selecting components.
-- Discussed how findings from existing research can help establish a suitable control and mechanical architecture for the proposed robot.
+- Reviewed paper collection and screening across the assigned research areas.
+- Discussed comparing robot configuration, modelling, control, experimental results and limitations.
+- Explored reinforcement-learning-based terrain adaptation as a possible research direction.
+- Ran an initial/basic MuJoCo simulation exploration.
+- Identified the need to understand mechanical and electrical requirements before selecting components.
+- Discussed using literature findings to guide a feasible architecture.
 
-### Decisions made
-- Continue literature analysis before freezing the robot architecture.
-- Compare existing control approaches based on stability, complexity and suitability for the proposed robot.
-- Use research findings to identify suitable sensors, actuators and other hardware components.
-- Maintain the literature survey matrix with technical details and limitations of the selected papers.
-- Prioritize understanding and establishing a feasible baseline control approach before considering advanced reinforcement learning implementation.
-
-### Open questions
-- How can reinforcement learning be integrated with conventional control methods?
-- What sensors are required for state estimation and terrain adaptation?
-- Which actuators and mechanical components meet the project's requirements and budget?
-- How can the proposed robot be modelled and validated through simulation?
-- What should be the optimal robot height, and what torque requirements need to be considered?
+### Decisions
+- Continue literature analysis before freezing the architecture.
+- Compare control approaches by stability, complexity and suitability.
+- Use research findings to guide sensor, actuator and hardware selection.
+- Establish a feasible baseline control approach before considering advanced RL implementation.
 
 ### Action items
+
 | Action | Owner | Due date | Status |
 |---|---|---|---|
-| Complete assigned research paper analysis | All members | Next meeting | Done |
-| Update the literature survey comparison matrix | All members | Next meeting | Done |
-| Identify relevant control techniques and their limitations | Shanmukha / Umaa | Next meeting | Done |
-| Research suitable mechanical components and actuators | Rakesh / Surya | Next meeting | Pending |
-| Identify suitable sensors and their specifications | Team | Next meeting | Pending |
+| Complete assigned paper analysis and comparison matrix | All members | Next meeting | Done |
+| Identify control techniques and limitations | Shanmukha / Uma | Next meeting | Done |
+| Research mechanical components and actuators | Rakesh / Surya | Next meeting | Pending |
+| Identify sensors and specifications | Team | Next meeting | Pending |
 | Prepare preliminary BOM | Team | Next meeting | Pending |
-| Discuss potential robot architecture based on research findings | Team | Next meeting | In progress |
+| Discuss architecture using research findings | Team | Next meeting | In progress |
 
 ---
 
 ## Meeting — 11 December 2026
 
-**Purpose:** Review project progress and plan tasks for the first review.  
-**Attendees:** Shanmukha, Rakesh, Surya, Umaa
-
-### Agenda
-1. Review research papers on reinforcement learning and terrain adaptation.
-2. Discuss robot dimensions, kinematics, dynamics and motor selection.
-3. Review basic mechanical design and simulation plans.
-4. Finalize literature survey and select six papers for the first review.
-5. Plan preparation of the first-review PPT.
+**Purpose:** Review project progress and plan for Review 1  
+**Attendees:** Shanmukha, Rakesh, Surya, Uma
 
 ### Discussion notes
-- Presented research papers and project progress to the mentor.
+- Presented research papers and project progress.
 - Discussed reinforcement learning for terrain adaptation.
-- Finalized preliminary robot height as 50 cm.
-- Completed initial kinematic equations.
-- Dynamics analysis to be carried out in MATLAB.
-- Discussed motor selection and terrain evaluation.
-- Basic robot design targeted for completion by next week.
-- Shortlist six research papers and classify the literature survey.
-- Prepare PPT for the first project review..
+- Set the preliminary robot height target at approximately 0.50 m; the current design constraint is below 0.50 m.
+- Drafted initial kinematic equations.
+- Planned dynamics analysis in MATLAB.
+- Discussed motor selection, terrain evaluation, and the basic robot design.
+- Shortlisted papers and organised the literature review for the first review presentation.
 
-### Decisions made
-- Proceed with MATLAB-based dynamics analysis.
-- Conduct an in-depth study of RL approaches.
-- Complete preliminary design and motor selection.
-- Develop the robot model after completing calculations.
-- Finalize six papers and prepare the literature survey and review PPT.
-### Open questions
-- Which RL algorithm is suitable?
-- What motor torque and specifications are required?
-- Which terrains should be considered for testing?
-- How will the model be validated?eed to be considered?
-- What is the research novelty of our project, and how can we differentiate it from existing work?
+### Decisions and action items
+- Continue MATLAB-based dynamics analysis.
+- Study RL approaches as a possible research direction, subject to feasibility.
+- Complete preliminary design and motor-sizing work.
+- Finalise the selected review papers and presentation.
 
-### Action items
 | Action | Owner | Due date | Status |
 |---|---|---|---|
-|Complete dynamics analysis in MATLAB |	Shanmukha / Team |	Next meeting |	In progress
-|Study RL approaches | Shanmukha / Umaa |	Next meeting |	Done
-|Research motor selection and torque |	Rakesh / Surya |	Next meeting |	Pending
-|Complete basic robot design | Team | Next meeting |	In progress
-|Shortlist six papers and classify literature |	All members |	First review |	Done
-|Prepare first-review PPT	 | All members |	First review |	Done
+| Continue dynamics analysis in MATLAB | Shanmukha / Team | Next meeting | In progress |
+| Study RL approaches | Shanmukha / Uma | Next meeting | Done |
+| Research motor selection and torque | Rakesh / Surya | Next meeting | Pending |
+| Complete basic robot design | Team | Next meeting | In progress |
+| Finalise literature review and presentation | All members | Review 1 | Done |
 
 ---
 
 ## Meeting — 18 December 2026
 
-**Purpose:** Prepare for the first project review and consolidate the presentation.  
-**Attendees:** Shanmukha, Rakesh, Surya, Umaa
-
-### Agenda
-1. Review the progress of the first-review presentation.
-2. Consolidate the literature survey and research findings.
-3. Organize the technical content for the review.
-4. Plan the remaining preparation before the review.
+**Purpose:** Prepare and consolidate the first-review presentation  
+**Attendees:** Shanmukha, Rakesh, Surya, Uma
 
 ### Discussion notes
-- Worked on preparing the presentation for the first project review.
-- Consolidated the selected research papers and their key findings.
-- Prepared the comparative summary and identified research gaps from the reviewed papers.
-- Organized the project progress and technical content for presentation.
+- Consolidated selected research papers and key findings.
+- Prepared the comparative summary and identified candidate research gaps.
+- Organised project progress and technical content for presentation.
 - The first project review was postponed to the following week.
 
-### Decisions made
-- Continue preparing and refining the review presentation.
-- Use the additional time to verify the research content and improve presentation readiness.
-- Attend the first project review the following week.
+### Decisions and action items
+- Refine the presentation and verify the literature comparison.
+- Prepare for questions from the review panel.
+- Present at the rescheduled review.
 
-### Open questions
-- Are there any changes required in the presentation based on the final review preparation?
-- What feedback and directions will be provided by the review panel?
-
-### Action items
 | Action | Owner | Due date | Status |
 |---|---|---|---|
-| Refine and finalize the first-review PPT | All members | Next week | Done |
-| Verify the literature survey and comparative summary | All members | Next week | Done |
-| Prepare for questions from the review panel | All members | Next week | Done |
-| Present project progress during the review | All members | Next week | Done |
+| Refine and finalise Review 1 presentation | All members | Following week | Done |
+| Verify literature survey and comparative summary | All members | Following week | Done |
+| Prepare for review questions | All members | Following week | Done |
 
 ---
 
 ## Meeting — 24 December 2026
 
-**Purpose:** Present project progress and discuss the next development stage.  
-**Attendees:** Shanmukha, Rakesh, Surya, Umaa
-
-### Agenda
-1. Present the current project progress to the mentor.
-2. Receive feedback on the proposed design and control approach.
-3. Discuss the priorities for the next project phase.
+**Purpose:** Present project progress and receive mentor feedback  
+**Attendees:** Shanmukha, Rakesh, Surya, Uma
 
 ### Discussion notes
-- Presented the project progress and literature review to the mentor.
-- The mentor advised removing the reinforcement learning (RL) component from the current scope.
-- The immediate priority is to complete the CAD design of the robot and develop a physical prototype.
-- Discussed revising the project plan based on the mentor's feedback.
+- Presented project progress and the literature review to the mentor.
+- The mentor advised removing reinforcement learning from the immediate project implementation scope.
+- The immediate priority is to complete the robot's CAD design and develop a physical prototype.
+- The project plan needs to be narrowed to a feasible control and implementation path within the remaining semester timeline.
 
-### Decisions made
-- Defer the RL component and focus on the mechanical design first.
-- Prioritize completing the CAD model before proceeding with prototype fabrication.
-- Prepare a working prototype for the next review.
+### Decisions / direction after feedback
+- Prioritise detailed mechanical CAD, component sizing, fabrication, and prototype development.
+- Establish a classical balance-control baseline before attempting advanced control.
+- Begin with fixed-leg-configuration balancing and a reduced wheeled-inverted-pendulum model.
+- Focus core experimental validation on planar-surface balancing and wheeled locomotion.
+- Progress towards coordinated wheel and leg control, controlled height adaptation, and gain-scheduled LQR if the baseline system and schedule permit.
+- **RL is deferred, not permanently abandoned.** Retain RL-based terrain-informed supervisory control as future research. Reconsider it only after the core prototype and control framework are functioning, if time remains and the mentor approves.
 
 ### Open questions
-- What changes are required in the robot's mechanical design?
-- Which components and fabrication methods should be selected for the prototype?
-- What is the revised timeline for CAD completion and prototype development?
+- Which final leg mechanism and actuator arrangement best fit the CAD, torque requirements, and budget?
+- What motor, driver, and battery specifications are required?
+- What is the simplest safe route to a repeatable hardware balance demonstration?
+- Which height configurations and planar experiments can be validated within the semester?
 
 ### Action items
+
 | Action | Owner | Due date | Status |
 |---|---|---|---|
-| Revise the project scope and plan based on mentor feedback | All members | Next meeting | In progress |
-| Complete the robot's CAD design | Team | Next review | Pending |
-| Finalize components and fabrication requirements | Team | Next review | Pending |
-| Develop the physical prototype | Team | Next review | Pending |
+| Revise project scope and development plan | Team | Next meeting | In progress |
+| Complete and verify robot CAD design | Team | Before fabrication | Pending |
+| Calculate actuator requirements and finalise BOM | Team | Before procurement | Pending |
+| Develop the physical prototype | Team | Review 2 | Pending |
+| Develop reduced WIP model and fixed-LQR baseline | Control/modelling team | Review 2 | Pending |
+| Prepare safe subsystem and balancing tests | Team | Before hardware balancing | Pending |
 
 ---
-
