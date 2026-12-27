@@ -62,7 +62,7 @@ See the [roadmap](docs/roadmap.md) for development phases and [progress tracker]
 - [Progress tracker](docs/progress.md) — completed work, review feedback, blockers, and next actions.
 - [Roadmap](docs/roadmap.md) — target milestones.
 - [Meeting minutes](docs/meeting_minutes.md) — discussion records and mentor feedback.
-- [Work breakdown](docs/work_breakdown.md) — eight consolidated work bins.
+- [Task bins](docs/task_bins.md) — eight consolidated task bins.
 - [Team strengths](docs/team_strengths.md) — team skill matrix.
 - [Literature survey](research/literature_survey.md) — paper assignments and comparison matrix.
 - [Project rules](project_rules.md) — collaboration conventions.
