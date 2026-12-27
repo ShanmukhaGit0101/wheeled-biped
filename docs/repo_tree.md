@@ -4,7 +4,7 @@ Keep the repository small and organised around durable project records and actua
 
 ## Current and intended structure
 
-\`\`\`text
+```text
 wheeled-biped/
 ├── README.md
 ├── LICENSE
@@ -32,7 +32,7 @@ wheeled-biped/
     ├── control/
     ├── electronics/
     └── experiments/
-\`\`\`
+```
 
 The engineering subfolders above are the intended grouping. Create them only when adding the first relevant files; avoid empty placeholder folders.
 
