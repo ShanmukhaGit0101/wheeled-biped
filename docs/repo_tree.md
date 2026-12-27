@@ -1,54 +1,65 @@
 # Repository Structure
 
-This document describes the intended organisation of the Wheeled Biped repository. Create engineering folders when their work begins; avoid empty folders and unnecessary documentation.
+Keep the repository small and organised around durable project records and actual engineering deliverables. Do not create folders or documents merely to represent every task.
 
-```text
+## Current and intended structure
+
+\`\`\`text
 wheeled-biped/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
 ├── project_rules.md
+│
 ├── docs/
-│   ├── project_decisions.md
-│   ├── team_strengths.md
-│   ├── roadmap.md
 │   ├── progress.md
+│   ├── roadmap.md
+│   ├── project_decisions.md
 │   ├── meeting_minutes.md
-│   └── repo_tree.md
+│   ├── team_strengths.md
+│   ├── work_breakdown.md
+│   ├── repo_tree.md
+│   └── misc/
+│       └── R1_slides.md
+│
 ├── research/
 │   └── literature_survey.md
-├── mechanical/
-├── electronics/
-├── simulation/
-├── control/
-├── experiments/
-├── project_management/
-└── .github/
-    └── ISSUE_TEMPLATE/
-```
+│
+└── engineering/              # Add subfolders when real work is ready
+    ├── mechanical/
+    ├── modelling/
+    ├── simulation/
+    ├── control/
+    ├── electronics/
+    └── experiments/
+\`\`\`
+
+The engineering subfolders above are the intended grouping. Create them only when adding the first relevant files; avoid empty placeholder folders.
 
 ## Directory responsibilities
 
 | Path | Purpose |
 |---|---|
-| `README.md` | Short project introduction, objectives, team, milestones, and navigation |
-| `project_rules.md` | Collaboration, Git, documentation, and engineering standards |
-| `docs/` | Decisions, team skills, roadmap, progress, meeting records, and repository guide |
-| `research/` | Literature survey, paper notes, research gap, and references |
-| `mechanical/` | CAD, drawings, mechanism design, calculations, and structural analysis |
-| `electronics/` | Electrical architecture, schematics, wiring, PCB, firmware interfaces, and component datasheets |
-| `simulation/` | Robot description, worlds, simulation launch files, and simulation-specific documentation |
-| `control/` | Control models, algorithms, implementation, and tuning records |
-| `experiments/` | Test procedures, raw/processed results, plots, and validation reports |
-| `project_management/` | Optional detailed schedules, procurement tracking, and risk records if needed |
-| `.github/ISSUE_TEMPLATE/` | Reusable issue templates for bugs, tasks, and design reviews |
+| Root files | Project introduction, license, ignore rules, and collaboration conventions |
+| docs/ | Progress, roadmap, accepted decisions, meeting records, team skills, work breakdown, and repository guide |
+| docs/misc/ | Historical or supporting review material that should be retained but is not part of the active project specification |
+| research/ | Literature survey, paper notes, and research references |
+| engineering/mechanical/ | CAD assemblies, part drawings, manufacturing files, and mechanical validation |
+| engineering/modelling/ | Kinematics, dynamics, MATLAB scripts, derivations, and engineering calculations |
+| engineering/simulation/ | MuJoCo models, simulation configuration, scenarios, and results |
+| engineering/control/ | LQR, PD, gain scheduling, controller implementation notes, and tuning |
+| engineering/electronics/ | Electrical schematics, wiring, firmware, and embedded implementation |
+| engineering/experiments/ | Test procedures, raw/processed logs, plots, and validation reports |
 
-## 1. Team task allocation
+## Documentation ownership
 
-| Member | Assigned Role | Literature Review | Software / Learning Tasks | Component Selection & BOM Ownership | Week 1 Deliverables (27–30 Nov) | Week 2 Deliverables (1–4 Dec) |
-|---|---|---|---|---|---|---|
-| **Shanmukha** | System Integration, Electronics & Control Lead | Bin 3 – Dynamics, Balance & Control; Bin 4 – Locomotion, Terrain Adaptation & Intelligent Control | Install ROS 2 Humble; learn ROS 2 nodes, topics, TF, URDF/Xacro and basic robot visualisation in RViz2 | Battery, BMS, motor drivers, voltage regulators, microcontroller, onboard computer, power distribution and wiring | Read Bin 3 papers; identify electronics and power-system options; prepare preliminary electrical architecture | Complete Bin 4 review; calculate power budget, peak/continuous current, battery capacity and runtime; shortlist electronics |
-| **Rakesh** | Mechanical Design & Fabrication Lead | Bin 1 – Robot Morphology & Mechanical Design; Bin 2 – Actuation, Drivetrain & Transmission | Set up CAD/FEA tools; learn assembly modelling, joints, material selection and CAD export | Chassis, leg links, hip/knee joint structures, wheel mounts, bearings, shafts, brackets, fasteners and structural materials | Read Bin 1 papers; explore robot morphologies, leg mechanisms, chassis and material options | Complete Bin 2 review; prepare preliminary dimensions, mass estimate, structural-load calculations and mechanical BOM |
-| **Surya** | Actuation, Drivetrain & Engineering Validation Lead | Bin 2 – Actuation, Drivetrain & Transmission; Bin 3 – Dynamics, Balance & Control | Learn motor specifications, encoder feedback, PWM, motor drivers and basic motor-control concepts | Wheel motors, hip/knee actuators, gearboxes, belt drives, pulleys, couplings, wheel hubs and transmission components | Read Bin 2 papers; identify motor and drivetrain alternatives; collect datasheets and specifications | Complete Bin 3 review; calculate wheel torque, RPM, power, joint torque, gear ratios and shortlist actuators |
-| **Umaa** | Sensors, Simulation & Research Documentation Lead | Bin 4 – Locomotion, Terrain Adaptation & Intelligent Control; Bin 1 – Robot Morphology & Mechanical Design | Set up Python environment, Gazebo, RViz2; learn sensor topics, basic simulation and sensor integration in ROS 2 | IMU, wheel encoders, joint-position sensors, limit switches, obstacle/distance sensors and optional camera/depth sensor | Read Bin 4 papers; identify sensor options, specifications and interfaces | Complete Bin 1 review; compare sensors, determine sensor placement, update sensor BOM and prepare simulation requirements |
+- README.md: concise project description and navigation.
+- docs/progress.md: actual progress, review feedback, blockers, and next actions.
+- docs/roadmap.md: target milestones and development sequence.
+- docs/project_decisions.md: authoritative technical decisions and open choices.
+- docs/meeting_minutes.md: meeting discussion and action records.
+- docs/team_strengths.md: team skill matrix and work preferences.
+- docs/work_breakdown.md: consolidated work bins and task-level scope.
+- research/literature_survey.md: literature collection and comparison.
 
+Avoid duplicating the same information across files. Record mentor comments in meeting minutes, summarise their impact in progress, and put only accepted technical changes in project decisions.
