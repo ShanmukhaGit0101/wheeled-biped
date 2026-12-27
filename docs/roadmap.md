@@ -9,7 +9,7 @@ The immediate priority is a working physical prototype and a validated classical
 
 | Period | Phase | Main activities | Exit evidence |
 |---|---|---|---|
-| Late December 2026 | Scope and design consolidation | Apply Review 1 feedback; verify configuration, coordinate conventions, CAD dimensions, and requirements | Updated decisions, CAD plan, work breakdown |
+| Late December 2026 | Scope and design consolidation | Apply Review 1 feedback; verify configuration, coordinate conventions, CAD dimensions, and requirements | Updated decisions, CAD plan, task bins |
 | Late Dec–early Jan | Mechanical design and engineering analysis | Complete CAD; estimate mass/COM/inertia; derive kinematics and reduced WIP dynamics; calculate wheel and joint requirements | CAD assembly, derivations, preliminary sizing and BOM |
 | January 2027 | Fabrication and parallel development | Manufacture chassis/links; procure components; build staged MuJoCo model; develop MATLAB analysis and fixed LQR; prepare Teensy firmware and sensor interfaces | Fabricated subsystems, simulation baseline, controller and firmware tests |
 | 1–11 February | Assembly and commissioning | Assemble robot, integrate power and sensors, validate motor/encoder directions, IMU, E-stop and wiring | Safe integrated prototype with documented subsystem checks |
@@ -50,17 +50,7 @@ Dates are planning targets, not claims that work is complete. Update the roadmap
 - Record accepted technical choices in project_decisions.md.
 - Maintain calculations, test procedures, evidence, plots, and review material.
 
-## 3. Control-development sequence
-
-1. **Baseline:** fixed leg posture, state estimation, reduced WIP model, and LQR.
-2. **Locomotion:** wheel velocity tracking and differential steering.
-3. **Leg coordination:** joint-space PD and controlled body-height changes.
-4. **Adaptation:** compare fixed-gain and height-dependent/gain-scheduled LQR.
-5. **Optional research extension:** revisit RL-based terrain/supervisory control only after the core robot works, with sufficient time and mentor approval.
-
-The project does not depend on RL, stair climbing, or a terrain-perception subsystem for completion.
-
-## 4. Review deliverables
+## 3. Review deliverables
 
 ### Review 2 — 12 February 2027
 - Mechanical CAD and fabrication/assembly status.
@@ -77,19 +67,3 @@ The project does not depend on RL, stair climbing, or a terrain-perception subsy
 - Height adaptation and gain-scheduled LQR evaluation, subject to hardware readiness.
 - Quantitative experimental results and limitations.
 - Future work, including possible RL-based supervisory control.
-
-## 5. Risks and mitigation
-
-- **Actuator selection before calculations:** do not purchase leg actuators until torque and speed requirements are estimated.
-- **Full model complexity:** validate the reduced WIP model before building the full six-DOF simulation.
-- **Control integration too early:** validate IMU, encoders, motor directions, and safety independently before balancing.
-- **Fabrication delays:** freeze critical geometry and check component lead times early.
-- **Over-scoping:** protect the fixed-LQR and working-prototype baseline; advanced adaptation and RL remain secondary.
-- **Unsafe testing:** use a restraint/stand for initial balancing, conservative tilt and current limits, and an independent emergency stop.
-
-## 6. Progress tracking
-
-- Actual completed work and review actions: progress.md.
-- Accepted technical choices and unresolved decisions: project_decisions.md.
-- Consolidated work packages: work_breakdown.md.
-- Meeting discussion records: meeting_minutes.md.
